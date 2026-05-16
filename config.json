@@ -1,0 +1,15 @@
+{
+  "ssh": {
+    "default_port": 22,
+    "timeout": 10
+  },
+  "ui": {
+    "window_title": "SSH Controller",
+    "width": 800,
+    "height": 500
+  },
+  "features": {
+    "auto_connect": false,
+    "save_sessions": false
+  }
+}
